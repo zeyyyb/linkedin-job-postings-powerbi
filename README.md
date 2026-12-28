@@ -1,4 +1,4 @@
-[README (4).md](https://github.com/user-attachments/files/36896323/README.4.md)
+
 # LinkedIn Job Postings Dashboard (Power BI)
 
 An interactive Power BI dashboard built on the LinkedIn Job Postings dataset (2023, ~15,900 postings). It is the first part of a data project: exploring the job market with Power BI now, and with SQL (PostgreSQL) next.
